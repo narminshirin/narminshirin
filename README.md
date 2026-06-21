@@ -1,5 +1,4 @@
 <h1 align="center">Hi, I'm Narmin 👋</h1>
-
 <p align="center">
   <strong>Backend Developer · Laravel · PHP · Flutter</strong><br>
   <em>Baku, Azerbaijan 🇦🇿</em>
@@ -45,40 +44,37 @@ I'm a backend developer focused on building clean, scalable APIs and full-stack 
 ## 🚀 Projects
 
 ### Full-Stack (API + Frontend)
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[inkpress](https://github.com/narminshirin/inkpress)** + **[api](https://github.com/narminshirin/inkpress-api)** | Blog & content publishing platform | React, TypeScript, Laravel |
-| **[payvault](https://github.com/narminshirin/payvault)** + **[api](https://github.com/narminshirin/payvault-api)** | Payment vault & wallet management system | TypeScript, Laravel |
-| **[contentpilot](https://github.com/narminshirin/contentpilot)** + **[api](https://github.com/narminshirin/contentpilot-api)** | AI-assisted content management system | Laravel, PHP |
-| **[threadhub](https://github.com/narminshirin/threadhub)** + **[api](https://github.com/narminshirin/threadhub-api)** | Community discussion & forum platform | JavaScript, Laravel |
-| **[queuewatch](https://github.com/narminshirin/queuewatch)** + **[api](https://github.com/narminshirin/queuewatch-api)** | Queue monitoring & management dashboard | JavaScript, Laravel |
-| **[searchly](https://github.com/narminshirin/searchly)** + **[api](https://github.com/narminshirin/searchly-api)** | Advanced full-text search platform | JavaScript, Laravel |
-| **[lexora](https://github.com/narminshirin/lexora)** + **[api](https://github.com/narminshirin/lexora-api)** | Vocabulary & language learning app | Laravel, PHP |
-| **[leafscan](https://github.com/narminshirin/leafscan)** + **[api](https://github.com/narminshirin/leafscan-api)** | Plant disease detection platform | Laravel, PHP |
-| **[flagsmith](https://github.com/narminshirin/flagsmith)** + **[api](https://github.com/narminshirin/flagsmith-api)** | Feature flag & A/B testing system | JavaScript, Laravel |
-| **[multitenant](https://github.com/narminshirin/multitenant)** + **[api](https://github.com/narminshirin/multitenant-api)** | Multi-tenant SaaS boilerplate | JavaScript, Laravel |
-| **[larasail](https://github.com/narminshirin/larasail)** + **[api](https://github.com/narminshirin/larasail-api)** | Laravel server provisioning & deployment tool | JavaScript, Laravel |
+| Description | Stack |
+|-------------|-------|
+| Blog & content publishing platform | React, TypeScript, Laravel |
+| Payment vault & wallet management system | TypeScript, Laravel |
+| AI-assisted content management system | Laravel, PHP |
+| Community discussion & forum platform | JavaScript, Laravel |
+| Queue monitoring & management dashboard | JavaScript, Laravel |
+| Advanced full-text search platform | JavaScript, Laravel |
+| Vocabulary & language learning app | Laravel, PHP |
+| Plant disease detection platform | Laravel, PHP |
+| Feature flag & A/B testing system | JavaScript, Laravel |
+| Multi-tenant SaaS boilerplate | JavaScript, Laravel |
+| Laravel server provisioning & deployment tool | JavaScript, Laravel |
 
 ### API-Only (Laravel)
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[transitflow-api](https://github.com/narminshirin/transitflow-api)** | Public transport & route management API | Laravel, PHP, MySQL |
-| **[medibook-api](https://github.com/narminshirin/medibook-api)** | Doctor appointment & medical booking API | Laravel, PHP |
-| **[cloudstore-api](https://github.com/narminshirin/cloudstore-api)** | File storage & cloud management API | Laravel, PHP |
-| **[hirepath-api](https://github.com/narminshirin/hirepath-api)** | Job listing & recruitment platform API | Laravel, PHP |
-| **[wordsmith-api](https://github.com/narminshirin/wordsmith-api)** | Writing assistant & text processing API | Laravel, JavaScript |
+| Description | Stack |
+|-------------|-------|
+| Public transport & route management API | Laravel, PHP, MySQL |
+| Doctor appointment & medical booking API | Laravel, PHP |
+| File storage & cloud management API | Laravel, PHP |
+| Job listing & recruitment platform API | Laravel, PHP |
+| Writing assistant & text processing API | Laravel, JavaScript |
 
 ### Flutter Mobile Apps
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[flutter_plant_checker_app](https://github.com/narminshirin/flutter_plant_checker_app)** | AI-powered plant disease identification | Flutter, Dart |
-| **[flutter_bus_seating_app](https://github.com/narminshirin/flutter_bus_seating_app)** | Bus seat reservation app | Flutter, Dart, Laravel |
-| **[flutter_english_learning_app](https://github.com/narminshirin/flutter_english_learning_app)** | English vocabulary & learning app | Flutter, Dart |
-| **[flutter_yarn_app](https://github.com/narminshirin/flutter_yarn_app)** | Crochet & yarn project tracker | Flutter, Dart |
-| **[flutter_ui_designs](https://github.com/narminshirin/flutter_ui_designs)** | Flutter UI component showcase | Flutter, Dart |
+| Description | Stack |
+|-------------|-------|
+| AI-powered plant disease identification | Flutter, Dart |
+| Bus seat reservation app | Flutter, Dart, Laravel |
+| English vocabulary & learning app | Flutter, Dart |
+| Crochet & yarn project tracker | Flutter, Dart |
+| Flutter UI component showcase | Flutter, Dart |
 
 ---
 
