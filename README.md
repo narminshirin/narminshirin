@@ -91,7 +91,7 @@ I'm a backend developer focused on building clean, scalable APIs and full-stack 
 
 <p>
   <a href="mailto:jafarova.narmin08@gmail.com">📧 Email</a> ·
-  <a href="https://linkedin.com/in/narmin-jafarova/">💼 LinkedIn</a>
+  <a href="https://www.linkedin.com/in/narmin-jafarova/">💼 LinkedIn</a>
 </p>
 
 <p align="center">
